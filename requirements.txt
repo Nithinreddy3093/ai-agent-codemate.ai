@@ -1,0 +1,7 @@
+requests
+pyyaml
+python-gitlab
+PyGithub
+black
+flake8
+mypy

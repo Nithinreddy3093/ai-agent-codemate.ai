@@ -1,0 +1,17 @@
+git_providers:
+  github:
+    token_env_var: GITHUB_TOKEN
+  gitlab:
+    token_env_var: GITLAB_TOKEN
+
+analysis:
+  max_file_size: 1000000  # 1MB
+  check_docstrings: true
+  check_long_functions: true
+  check_dangerous_patterns: true
+  check_credentials: true
+
+feedback:
+  include_suggestions: true
+  include_issues: true
+  include_quality_score: true
